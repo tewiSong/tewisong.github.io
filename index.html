@@ -164,17 +164,9 @@
         line-height: 1.38;
       }
 
-      .hero h1 {
-        margin: 0;
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(2.35rem, 6vw, 4.2rem);
-        font-weight: 500;
-        line-height: 1.06;
-      }
-
       .hero p {
         max-width: 780px;
-        margin: 16px 0 0;
+        margin: 0;
         color: #3c4043;
         font-size: 1.08rem;
       }
@@ -268,14 +260,9 @@
         text-align: center;
       }
 
-      .authors {
+      .citation {
         margin: 5px 0 0;
         color: #3c4043;
-      }
-
-      .venue {
-        margin: 4px 0 0;
-        color: var(--muted);
       }
 
       .paper-links {
@@ -401,11 +388,10 @@
       <main>
         <header class="hero">
           <p class="kicker">Knowledge Graphs · Neuro-Symbolic AI · Scientific Representation Learning</p>
-          <h1>Representing structured knowledge for reliable reasoning systems.</h1>
           <p>
             I am a Postdoctoral Fellow at KAUST. My research focuses on knowledge graph
             embedding, ontology representation and pre-training, neuro-symbolic reasoning,
-            agent memory and planning, higher-order relational learning, and scientific and
+            agent memory and planning, hypergraph learning, and scientific and
             biomedical representation learning.
           </p>
           <div class="quick-links">
@@ -427,7 +413,7 @@
             <span class="tag">Ontology representation</span>
             <span class="tag">Neuro-symbolic reasoning</span>
             <span class="tag">Agent memory and planning</span>
-            <span class="tag">Higher-order relational learning</span>
+            <span class="tag">Hypergraph and higher-order relational learning</span>
             <span class="tag">Biomedical representation learning</span>
           </div>
         </section>
@@ -437,7 +423,15 @@
           <ul class="news">
             <li>
               <span class="date">2026</span>
-              <span>Two papers accepted: <em>Hyper-Enz</em> at KDD 2026 and <em>Robust Knowledge Graph Embedding via Denoising</em> at ESWC 2026.</span>
+              <span><em>Hyper-Enz</em> will appear at KDD 2026.</span>
+            </li>
+            <li>
+              <span class="date">2026</span>
+              <span><em>Robust Knowledge Graph Embedding via Denoising</em> will appear at ESWC 2026.</span>
+            </li>
+            <li>
+              <span class="date">2025</span>
+              <span><em>FlexMol</em> will appear at CIKM 2025.</span>
             </li>
             <li>
               <span class="date">2025</span>
@@ -461,10 +455,13 @@
             <div class="thumb">KDD<br />2026</div>
             <div>
               <h3>Improving Enzyme Prediction with Chemical Reaction Equations by Hypergraph-Enhanced Knowledge Graph Embeddings</h3>
-              <p class="authors"><strong>Tengwei Song</strong>, Zhen Han, Long Yin, Zhiqiang Xu, et al.</p>
-              <p class="venue">ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 2026. Accepted.</p>
+              <p class="citation"><strong>Tengwei Song</strong>, Zhen Han, Long Yin, and Zhiqiang Xu.</p>
+              <p class="citation">In <em>Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining</em>, 2026.</p>
               <div class="paper-links">
                 <a href="hyper-enz.pdf">PDF</a>
+                <a href="https://doi.org/10.1145/3770854.3780178">DOI</a>
+                <a href="https://arxiv.org/abs/2601.05330">arXiv</a>
+                <a href="https://github.com/maranasgroup/EnzRank">Code</a>
               </div>
             </div>
           </article>
@@ -473,10 +470,12 @@
             <div class="thumb">ESWC<br />2026</div>
             <div>
               <h3>Robust Knowledge Graph Embedding via Denoising</h3>
-              <p class="authors"><strong>Tengwei Song</strong>, Xudong Ma, Yang Liu, Jie Luo, et al.</p>
-              <p class="venue">Extended Semantic Web Conference, 2026. Accepted.</p>
+              <p class="citation"><strong>Tengwei Song</strong>, Xudong Ma, Yang Liu, and Jie Luo.</p>
+              <p class="citation">In <em>Proceedings of the Extended Semantic Web Conference</em>, 2026.</p>
               <div class="paper-links">
                 <a href="robust.pdf">PDF</a>
+                <a href="https://arxiv.org/abs/2505.18171">arXiv</a>
+                <a href="https://github.com/tewiSong/RKGE">Code</a>
               </div>
             </div>
           </article>
@@ -485,8 +484,8 @@
             <div class="thumb">TKDE<br />2025</div>
             <div>
               <h3>Expressiveness Analysis and Enhancing Framework for Geometric Knowledge Graph Embedding Models</h3>
-              <p class="authors"><strong>Tengwei Song</strong>, Long Yin, Yang Liu, Long Liao, Jie Luo, and Zhiqiang Xu.</p>
-              <p class="venue">IEEE Transactions on Knowledge and Data Engineering, 37(1), 2025.</p>
+              <p class="citation"><strong>Tengwei Song</strong>, Long Yin, Yang Liu, Long Liao, Jie Luo, and Zhiqiang Xu.</p>
+              <p class="citation"><em>IEEE Transactions on Knowledge and Data Engineering</em>, 37(1):306-320, 2025.</p>
               <div class="paper-links">
                 <a href="Expressiveness_Analysis_and_Enhancing_Framework_for_Geometric_Knowledge_Graph_Embedding_Models.pdf">PDF</a>
                 <a href="https://doi.org/10.1109/TKDE.2024.3486915">DOI</a>
@@ -498,10 +497,26 @@
             <div class="thumb">CIKM<br />2025</div>
             <div>
               <h3>Unified Molecule Pre-training with Flexible 2D and 3D Modalities: Single and Paired Modality Integration</h3>
-              <p class="authors"><strong>Tengwei Song</strong>, Meng Wu, and Yanjun Fang.</p>
-              <p class="venue">ACM International Conference on Information and Knowledge Management, 2025.</p>
+              <p class="citation"><strong>Tengwei Song</strong>, Min Wu, and Yuan Fang.</p>
+              <p class="citation">In <em>Proceedings of the 34th ACM International Conference on Information and Knowledge Management</em>, 2025.</p>
               <div class="paper-links">
-                <a href="CV_TengweiSong.pdf">Listed in CV</a>
+                <a href="FlexMol.pdf">PDF</a>
+                <a href="https://doi.org/10.1145/3746252.3761084">DOI</a>
+                <a href="https://arxiv.org/abs/2510.07035">arXiv</a>
+                <a href="https://github.com/tewiSong/FlexMol">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="thumb">KSEM<br />2023</div>
+            <div>
+              <h3>Dual Channel Knowledge Graph Embedding with Ontology Guided Data Augmentation</h3>
+              <p class="citation"><strong>Tengwei Song</strong>, Long Yin, Xudong Ma, and Jie Luo.</p>
+              <p class="citation">In <em>Knowledge Science, Engineering and Management</em>, pages 379-392, 2023.</p>
+              <div class="paper-links">
+                <a href="DKOG.pdf">PDF</a>
+                <a href="https://doi.org/10.1007/978-3-031-40283-8_32">DOI</a>
               </div>
             </div>
           </article>
@@ -510,11 +525,12 @@
             <div class="thumb">SIGIR<br />2023</div>
             <div>
               <h3>Spatio-Temporal Hypergraph Learning for Next POI Recommendation</h3>
-              <p class="authors">Xiaodong Yan, <strong>Tengwei Song</strong>, Yifeng Jiao, Jianshan He, Jiaotuan Wang, and Ruopeng Li.</p>
-              <p class="venue">Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval, 2023.</p>
+              <p class="citation">Xiaodong Yan, <strong>Tengwei Song</strong>, Yifeng Jiao, Jianshan He, Jiaotuan Wang, and Ruopeng Li.</p>
+              <p class="citation">In <em>Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval</em>, 2023.</p>
               <div class="paper-links">
                 <a href="STHGCN.pdf">PDF</a>
                 <a href="https://doi.org/10.1145/3539618.3591770">DOI</a>
+                <a href="https://github.com/alipay/Spatio-Temporal-Hypergraph-Model">Code</a>
               </div>
             </div>
           </article>
@@ -523,8 +539,8 @@
             <div class="thumb">KSEM<br />2022</div>
             <div>
               <h3>Attention-based Learning for Multiple Relation Patterns in Knowledge Graph Embedding</h3>
-              <p class="authors"><strong>Tengwei Song</strong> and Jie Luo.</p>
-              <p class="venue">Knowledge Science, Engineering and Management, 2022.</p>
+              <p class="citation"><strong>Tengwei Song</strong> and Jie Luo.</p>
+              <p class="citation">In <em>Knowledge Science, Engineering and Management</em>, pages 658-670, 2022.</p>
               <div class="paper-links">
                 <a href="attention.pdf">PDF</a>
                 <a href="https://doi.org/10.1007/978-3-031-10983-6_50">DOI</a>
@@ -536,10 +552,13 @@
             <div class="thumb">NeurIPS<br />2021</div>
             <div>
               <h3>Rot-Pro: Modeling Transitivity by Projection in Knowledge Graph Embedding</h3>
-              <p class="authors"><strong>Tengwei Song</strong>, Jie Luo, and Lei Huang.</p>
-              <p class="venue">Advances in Neural Information Processing Systems, 2021.</p>
+              <p class="citation"><strong>Tengwei Song</strong>, Jie Luo, and Lei Huang.</p>
+              <p class="citation">In <em>Advances in Neural Information Processing Systems</em>, 2021.</p>
               <div class="paper-links">
                 <a href="NeurIPS-2021-rot-pro-modeling-transitivity-by-projection-in-knowledge-graph-embedding-Paper.pdf">PDF</a>
+                <a href="https://papers.nips.cc/paper/2021/hash/cf2f3fe19ffba462831d7f037a07fc83-Abstract.html">NeurIPS</a>
+                <a href="https://arxiv.org/abs/2110.14450">arXiv</a>
+                <a href="https://github.com/tewiSong/Rot-Pro">Code</a>
               </div>
             </div>
           </article>
@@ -552,50 +571,35 @@
               <div class="date">Apr 2025 - Present</div>
               <div>
                 <h3>Postdoctoral Fellow, KAUST</h3>
-                <p>Ontology embedding, agent memory, and neuro-symbolic agent planning.</p>
               </div>
             </article>
             <article class="item">
               <div class="date">Sep 2018 - Dec 2024</div>
               <div>
                 <h3>Ph.D. in Software Engineering, Beihang University</h3>
-                <p>Dissertation: Semantic Constrained Knowledge Graph Embedding.</p>
               </div>
             </article>
             <article class="item">
               <div class="date">Apr 2024 - Dec 2024</div>
               <div>
                 <h3>Visiting Student, Singapore Management University</h3>
-                <p>Unified molecule pre-training with flexible 2D and 3D modalities.</p>
               </div>
             </article>
             <article class="item">
               <div class="date">Dec 2023 - Mar 2024</div>
               <div>
                 <h3>Research Assistant, MBZUAI</h3>
-                <p>Hypergraph-enhanced enzyme prediction from chemical reaction equations.</p>
               </div>
             </article>
             <article class="item">
               <div class="date">Jul 2022 - Feb 2023</div>
               <div>
                 <h3>Algorithm Intern, Ant Group</h3>
-                <p>Spatio-temporal hypergraph learning for next-POI recommendation.</p>
-              </div>
-            </article>
-            <article class="item">
-              <div class="date">Sep 2014 - Jul 2018</div>
-              <div>
-                <h3>B.Eng. in Computer Science and Technology, Beijing Forestry University</h3>
-                <p>Thesis on improving SPARQL semantic rewriting algorithms over Spark.</p>
               </div>
             </article>
           </div>
         </section>
 
-        <footer>
-          Last updated May 2026. This page is generated from local CV and publication PDFs.
-        </footer>
       </main>
     </div>
   </body>
